@@ -1,8 +1,112 @@
 {
-  "last_updated": "2026-11-29T22:45:18.905760+00:00",
+  "last_updated": "2026-11-29T23:44:48.052622+00:00",
   "offers": [
     {
-      "title": "101° - Chaussures de randonnée Adidas Terrex Eastrail 3 climaproof du 40 au 48",
+      "title": "106° - Aspirateur Laveur Dreame H12 Pro Flexlite - À plat 180°, Lavage brosse 90°C / Séchage, 18 000 Pa",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/dreame-h12-pro-flex-lite-3474780",
+      "image": "https://static-pepper.dealabs.com/threads/raw/i8UwF/3474780_1/re/150x150/qt/55/3474780_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 159.0,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "116° - Chaufferette Main Rechargeable CIRYASR - 2 en 1, Base de charge, coloris noir ou blanc (vendeur tiers)",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/chaufferette-main-rechargeable-2-en-1-base-de-charge-noir-ou-blanc-3474513",
+      "image": "https://static-pepper.dealabs.com/threads/raw/pgENh/3474513_1/re/150x150/qt/55/3474513_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 13.99,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "114° - Lot de 3 paquets de 1 kg de café en grain Forte Perléo (2+1 offert) chez MaxiCoffee",
+      "store": "MaxiCoffee 39",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/lot-de-3-paquets-de-1-kg-de-cafe-en-grain-forte-perleo-21-offert-chez-maxicoffee-3474050",
+      "image": "https://static-pepper.dealabs.com/threads/raw/j15UB/3474050_1/re/150x150/qt/55/3474050_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 39.8,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "121° - Baskets Nike Air Jordan 3 Retro OG True Blue - Tailles 41 à 48.5",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-og-true-blue-tailles-du-41-au-475-3473996",
+      "image": "https://static-pepper.dealabs.com/threads/raw/IT5JM/3473996_1/re/150x150/qt/55/3473996_1.jpg",
+      "category": "Mode & sneakers",
+      "original_price": null,
+      "sale_price": 118.3,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "116° - Appareil photo Fujifilm X-T30 III - Black",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/appareil-photo-fujifilm-x-t30-iii-black-3474284",
+      "image": "https://static-pepper.dealabs.com/threads/raw/K7NB6/3474284_1/re/150x150/qt/55/3474284_1.jpg",
+      "category": "Création de contenu",
+      "original_price": null,
+      "sale_price": 850.0,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "117° - [Prime] Ventirad SAMA A60L - Double Tour ARGB, 265W TDP, Argenté (Vendeur tiers)",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/ventirad-sama-a60l-double-tour-argb-265w-tdp-argente-3474381",
+      "image": "https://static-pepper.dealabs.com/threads/raw/4NA55/3474381_1/re/150x150/qt/55/3474381_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 22.9,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "108° - Lot de 4 Capteur de Température et d'Humidité Sonoff SNZB-02B Zigbee (vendeur tiers)",
+      "store": "Amazon",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/sonoff-snzb-02b-capteur-zigbee-de-temperature-et-dhumidite-3474516",
+      "image": "https://static-pepper.dealabs.com/threads/raw/CoT9k/3474516_1/re/150x150/qt/55/3474516_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 27.9,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "135° - Enceintes bibliothèque Edifier Studio R1855DB - Bluetooth 5.0 aptX, 24 W RMS, 55 Hz–20 kHz, RCA/optique/AUX, noir (Vendeur Darty)",
+      "store": "Edifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/enceintes-bibliotheque-edifier-studio-r1855db-bluetooth-50-aptx-24-w-rms-55-hz-20-khz-rcaoptiqueaux-noir-vendeur-darty-3474351",
+      "image": "https://static-pepper.dealabs.com/threads/raw/VLbF5/3474351_1/re/150x150/qt/55/3474351_1.jpg",
+      "category": "Musique & studio",
+      "original_price": null,
+      "sale_price": 129.0,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "128° - Chaussures de randonnée Adidas Terrex Eastrail 3 climaproof du 40 au 48",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/chaussure-de-randonnee-adidas-terrex-eastrail-3-climaproof-du-40-au-48-3474677",
@@ -15,7 +119,7 @@
       "featured_score": 0
     },
     {
-      "title": "104° - Puzzle 3D Rowood en Bois Notre Dame de Paris, Kit Architecture DIY (Vendeur tiers)",
+      "title": "117° - Puzzle 3D Rowood en Bois Notre Dame de Paris, Kit Architecture DIY (Vendeur tiers)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/rowood-puzzle-3d-en-bois-notre-dame-de-paris-kit-architecture-diy-3473922",
@@ -28,7 +132,7 @@
       "featured_score": 0
     },
     {
-      "title": "106° - Mortal Kombat 11 sur Xbox One, Xbox Series X|S et PC (Dématérialisé)",
+      "title": "141° - Mortal Kombat 11 sur Xbox One, Xbox Series X|S et PC (Dématérialisé)",
       "store": "Xbox One",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/mortal-kombat-11-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3474772",
@@ -41,7 +145,7 @@
       "featured_score": 0
     },
     {
-      "title": "104° - Enceinte JBL Partybox 130 - Bluetooth, Noir, Portable, Spectacle Lumineux, IPX4, Connexion Multi-Enceintes, Microphone",
+      "title": "116° - Enceinte JBL Partybox 130 - Bluetooth, Noir, Portable, Spectacle Lumineux, IPX4, Connexion Multi-Enceintes, Microphone",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/enceinte-jbl-partybox-130-bluetooth-noir-portable-spectacle-lumineux-ipx4-connexion-multi-enceintes-microphone-3474059",
@@ -54,7 +158,7 @@
       "featured_score": 0
     },
     {
-      "title": "116° - Platine Vinyle Sony PS-LX3BT - Bluetooth, Connexion sans fil, Lecture entièrement automatique (Via Générateur de Code en Description)",
+      "title": "124° - Platine Vinyle Sony PS-LX3BT - Bluetooth, Connexion sans fil, Lecture entièrement automatique (Via Générateur de Code en Description)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/sony-ps-lx3bt-platine-connexion-sans-fil-lecture-entierement-automatique-3469303",
@@ -67,7 +171,7 @@
       "featured_score": 0
     },
     {
-      "title": "112° - Vinyle LP - Led Zeppelin",
+      "title": "118° - Vinyle LP - Led Zeppelin",
       "store": "E.lecl",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/vinyle-led-zeppelin-3450481",
@@ -80,7 +184,7 @@
       "featured_score": 0
     },
     {
-      "title": "108° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
+      "title": "105° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/prime-monopoly-star-wars-heroes-vs-villains-nintendo-switch-2-3474721",
@@ -93,7 +197,7 @@
       "featured_score": 0
     },
     {
-      "title": "118° - Assetto Corsa Rally sur PC (dématérialisé - Steam)",
+      "title": "123° - Assetto Corsa Rally sur PC (dématérialisé - Steam)",
       "store": "PC",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/assetto-corsa-rally-sur-pc-dematerialise-steam-3473736",
@@ -106,7 +210,7 @@
       "featured_score": 0
     },
     {
-      "title": "110° - Coffret 4K + Blu-Ray - Les Dix Commandements",
+      "title": "112° - Coffret 4K + Blu-Ray - Les Dix Commandements",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/coffret-4k-blu-ray-les-dix-commandements-3474135",
@@ -132,7 +236,7 @@
       "featured_score": 0
     },
     {
-      "title": "169° - Batterie de cuisine 8 pièces arthur martin",
+      "title": "182° - Batterie de cuisine 8 pièces arthur martin",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/batterie-de-cuisine-8-pieces-arthur-martin-3474621",
@@ -145,7 +249,7 @@
       "featured_score": 0
     },
     {
-      "title": "139° - [Via App] 1000 points à récupérer sur My Honor (Dématérialisé)",
+      "title": "146° - [Via App] 1000 points à récupérer sur My Honor (Dématérialisé)",
       "store": "My Honor",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/via-app-1000-points-a-recuperer-sur-my-honor-dematerialise-3444233",
@@ -158,7 +262,7 @@
       "featured_score": 0
     },
     {
-      "title": "143° - Moulin électrique Black+Decker - 150W, lames en acier inoxydable",
+      "title": "153° - Moulin électrique Black+Decker - 150W, lames en acier inoxydable",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/moulin-electrique-150w-blackdecker-lames-en-acier-inoxydable-3474237",
@@ -171,7 +275,7 @@
       "featured_score": 0
     },
     {
-      "title": "144° - Cafetière Expresso Jura Ono",
+      "title": "204° - Cafetière Expresso Jura Ono",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/cafetiere-expresso-jura-ono-3474785",
@@ -184,7 +288,7 @@
       "featured_score": 0
     },
     {
-      "title": "140° - Alimentation PC modulaire MSI MAG A750GLS PCIE5 ATX 3.1, 80 PLUS Gold",
+      "title": "149° - Alimentation PC modulaire MSI MAG A750GLS PCIE5 ATX 3.1, 80 PLUS Gold",
       "store": "Amazon. C'est une bonne base pour un",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/msi-mag-a750gls-pcie5-alimentation-modulaire-atx-31-80-plus-gold-3474195",
@@ -197,7 +301,7 @@
       "featured_score": 0
     },
     {
-      "title": "142° - Table Induction Bosch Serie 6 PIX631HC1E - 4 foyers, 7400 W, Multitouch+, Zone flex, Noir",
+      "title": "154° - Table Induction Bosch Serie 6 PIX631HC1E - 4 foyers, 7400 W, Multitouch+, Zone flex, Noir",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/table-induction-bosch-serie-6-pix631hc1e-4-foyers-7400-w-multitouch-zone-flex-noir-3474069",
@@ -210,7 +314,7 @@
       "featured_score": 0
     },
     {
-      "title": "176° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
+      "title": "244° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/lego-sega-40926-console-sega-mega-drive-479-pieces-3474802",
@@ -223,7 +327,7 @@
       "featured_score": 0
     },
     {
-      "title": "128° - Casque sans fil Bluetooth à réduction de bruit Sennheiser Momentum 4 Wireless - Noir",
+      "title": "133° - Casque sans fil Bluetooth à réduction de bruit Sennheiser Momentum 4 Wireless - Noir",
       "store": "Amaz",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/casque-sans-fil-bluetooth-a-reduction-de-bruit-sennheiser-momentum-4-wireless-noir-3473174",
@@ -236,7 +340,7 @@
       "featured_score": 0
     },
     {
-      "title": "134° - Porte-Embouts Dewalt DT70518T-QZ - Pivotant à 20°, avec 9 embouts Impact Torsion 25 mm",
+      "title": "138° - Porte-Embouts Dewalt DT70518T-QZ - Pivotant à 20°, avec 9 embouts Impact Torsion 25 mm",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/porte-embouts-dewalt-dt70518t-qz-pivotant-a-20-avec-9-embouts-impact-torsion-25-mm-3474260",
@@ -249,7 +353,7 @@
       "featured_score": 0
     },
     {
-      "title": "244° - Cage de musculation polyvalente - Power rack 900",
+      "title": "273° - Cage de musculation polyvalente - Power rack 900",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/decathlon-cage-de-musculation-polyvalente-power-rack-900-3474557",
@@ -262,7 +366,7 @@
       "featured_score": 0
     },
     {
-      "title": "209° - Reconditionné : Écran PC incurvé 32” KTC H32S17F - Full HD, 240 Hz, Dalle HVA, FreeSync, HDR10",
+      "title": "235° - Reconditionné : Écran PC incurvé 32” KTC H32S17F - Full HD, 240 Hz, Dalle HVA, FreeSync, HDR10",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-32-ktc-h32s17f-full-hd-240-hz-dalle-hva-freesync-hdr10-reconditionne-via-code-promo-3474215",
@@ -275,7 +379,7 @@
       "featured_score": 0
     },
     {
-      "title": "163° - Chaussures homme adidas VL Court 3.0 - Noir/Blanc",
+      "title": "170° - Chaussures homme adidas VL Court 3.0 - Noir/Blanc",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/chaussures-homme-adidas-vl-court-30-noirblanc-3474026",
@@ -283,110 +387,6 @@
       "category": "Mode & sneakers",
       "original_price": null,
       "sale_price": 27.45,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "278° - Sélection de vêtements Uniqlo en promotion - Ex : Veste en denim noire, du S au XL",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/selection-de-vetements-uniqlo-en-promotion-ex-veste-en-denim-noire-du-s-au-xl-3474628",
-      "image": "https://static-pepper.dealabs.com/threads/raw/xQiwh/3474628_1/re/150x150/qt/55/3474628_1.jpg",
-      "category": "Mode & sneakers",
-      "original_price": null,
-      "sale_price": 29.9,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "150° - Baskets PUMA Tazon 6 Fracture FM - Men's Sneaker, Tailles 44",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/puma-tazon-6-fracture-fm-mens-sneaker-t44-3474316",
-      "image": "https://static-pepper.dealabs.com/threads/raw/gMKQO/3474316_1/re/150x150/qt/55/3474316_1.jpg",
-      "category": "Mode & sneakers",
-      "original_price": null,
-      "sale_price": 25.49,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "157° - Avatar Frontiers of Pandora Edition D’entre Les Cendres Sur Ps5",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/avatar-frontiers-of-pandora-edition-dentre-les-cendres-sur-ps5-3474730",
-      "image": "https://static-pepper.dealabs.com/threads/raw/RAyE7/3474730_1/re/150x150/qt/55/3474730_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 19.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "221° - Sélection de chaussures Nike P-6000 - Ex. : marron - Tailles du 36 au 44",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/selection-de-chaussures-nike-p-6000-ex-blanc-et-rose-du-36-au-445-3474615",
-      "image": "https://static-pepper.dealabs.com/threads/raw/W14Fl/3474615_1/re/150x150/qt/55/3474615_1.jpg",
-      "category": "Mode & sneakers",
-      "original_price": null,
-      "sale_price": 49.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "142° - Sélection d'outils Parkside 20V en promotion - Ex : Aspirateur à main sans fil PHSSA 20-Li D2",
-      "store": "Lidl pendant la Black Week",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/selection-doutils-parkside-20v-en-promotion-ex-aspirateur-a-main-sans-fil-phssa-20-li-d2-a-1499-eur-3474631",
-      "image": "https://static-pepper.dealabs.com/threads/raw/8UwiY/3474631_1/re/150x150/qt/55/3474631_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 14.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "154° - Smartphone 6.99\" Redmi Note 17 5G - 6/256 Go, 120Hz, Batterie 7700mAh, Charge 45W, noir ou violet (via Paiement Paypal)",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-noir-ou-violet-via-paiement-paypal-3473118",
-      "image": "https://static-pepper.dealabs.com/threads/raw/oNgSk/3473118_1/re/150x150/qt/55/3473118_1.jpg",
-      "category": "High-tech",
-      "original_price": null,
-      "sale_price": 183.22,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "125° - Camera Nintendo switch 2",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/camera-nintendo-switch-2-officiel-3473625",
-      "image": "https://static-pepper.dealabs.com/threads/raw/F3wrw/3473625_1/re/150x150/qt/55/3473625_1.jpg",
-      "category": "Création de contenu",
-      "original_price": null,
-      "sale_price": 24.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "117° - Abonnement Brita Cartouche filtre à eau MAXTRA PRO Pure Performance - Pack de 4 (vendeur tiers)",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/abonnement-brita-cartouche-filtre-a-eau-maxtra-pro-pure-performance-pack-de-4-3473782",
-      "image": "https://static-pepper.dealabs.com/threads/raw/dOoou/3473782_1/re/150x150/qt/55/3473782_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 18.0,
       "discount_percent": null,
       "price_verified": false,
       "featured_score": 0
