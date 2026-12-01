@@ -1,8 +1,99 @@
 {
-  "last_updated": "2026-12-01T01:35:12.130591+00:00",
+  "last_updated": "2026-12-01T03:56:46.491762+00:00",
   "offers": [
     {
-      "title": "104° - Sandales Adidas Purechill",
+      "title": "100° - Montre Automatique Hamilton Jazzmaster Open Heart Auto - 40 mm, Verre Saphir, Bracelet Cuir, 80 h",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/montre-automatique-hamilton-jazzmaster-open-heart-auto-h32675581-40-mm-verre-saphir-bracelet-cuir-80-h-3474699",
+      "image": "https://static-pepper.dealabs.com/threads/raw/CO8rF/3474699_1/re/150x150/qt/55/3474699_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 916.0,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "125° - Smartphone 6,3\" Google Pixel 11 Pro - RAM 12 Go, 256 Go (Via ODR de 150€ et Bonus Reprise 200€)",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/smartphone-pixel-11-pro-5g-256-gonoir-volcanique-via-odr-150eur-et-bonus-reprise-200eur-3475777",
+      "image": "https://static-pepper.dealabs.com/threads/raw/A7mrh/3475777_1/re/150x150/qt/55/3475777_1.jpg",
+      "category": "High-tech",
+      "original_price": null,
+      "sale_price": 549.0,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "157° - Écouteurs sans fil Samsung Galaxy Buds4 Pro + Chargeur (Via ODR 50€)",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/ecouteurs-samsung-galaxy-buds4-pro-chargeur-via-odr-50eur-3475751",
+      "image": "https://static-pepper.dealabs.com/threads/raw/SYQVa/3475751_1/re/150x150/qt/55/3475751_1.jpg",
+      "category": "High-tech",
+      "original_price": null,
+      "sale_price": 99.99,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "110° - Aspirateur balai Miele Duoflex HX1 CarCare",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/aspirateur-balai-miele-duoflex-hx1-carcare-3475668",
+      "image": "https://static-pepper.dealabs.com/threads/raw/QOJ1z/3475668_1/re/150x150/qt/55/3475668_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 189.99,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "113° - Coffre-fort invisible Arregui Grid - 6 L, grille de ventilation",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/coffre-fort-arregui-grid-6l-invisible-grille-de-ventilation-3475134",
+      "image": "https://static-pepper.dealabs.com/threads/raw/41m1H/3475134_1/re/150x150/qt/55/3475134_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 71.96,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "127° - Couteau de poche Suisse Victorinox Spartan - 12 Fonctions, Noir",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/couteau-de-poche-suisse-victorinox-spartan-couteau-suisse-de-poche-multitool-12-fonctions-noir-3475064",
+      "image": "https://static-pepper.dealabs.com/threads/raw/b4spV/3475064_1/re/150x150/qt/55/3475064_1.jpg",
+      "category": "Autres bons plans",
+      "original_price": null,
+      "sale_price": 21.06,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "102° - Lego Ideas 21356 - Le bateau à vapeur du Mississippi",
+      "store": "Magasin à identifier",
+      "source": "Dealabs",
+      "url": "https://www.dealabs.com/bons-plans/le-bateau-a-vapeur-du-mississippi-21356-3472089",
+      "image": "https://static-pepper.dealabs.com/threads/raw/xihmr/3472089_1/re/150x150/qt/55/3472089_1.jpg",
+      "category": "LEGO & loisirs",
+      "original_price": null,
+      "sale_price": 263.99,
+      "discount_percent": null,
+      "price_verified": false,
+      "featured_score": 0
+    },
+    {
+      "title": "122° - Sandales Adidas Purechill",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/adidas-sandale-purechill-3475411",
@@ -15,7 +106,7 @@
       "featured_score": 0
     },
     {
-      "title": "110° - Traceur Ugreen FineTrack Slim G Smart Tag pour Android (Vendeur tiers)",
+      "title": "120° - Traceur Ugreen FineTrack Slim G Smart Tag pour Android (Vendeur tiers)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/ugreen-finetrack-slim-g-smart-tag-traceur-fonctionne-android-uniquement-3474607",
@@ -28,7 +119,7 @@
       "featured_score": 0
     },
     {
-      "title": "107° - Casque de Soudage Automatique Parkside Performance PSHP 1 A1",
+      "title": "109° - Casque de Soudage Automatique Parkside Performance PSHP 1 A1",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/lidl-masque-de-soudure-vision-xxl-3474905",
@@ -41,7 +132,7 @@
       "featured_score": 0
     },
     {
-      "title": "106° - Chaussure de running New Balance Fresh Foam 680 v8 Waterproof - du 40 au 47.5",
+      "title": "122° - Chaussure de running New Balance Fresh Foam 680 v8 Waterproof - du 40 au 47.5",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/chaussure-de-running-new-balance-fresh-foam-680-v8-waterproof-du-40-au-475-3475296",
@@ -54,7 +145,7 @@
       "featured_score": 0
     },
     {
-      "title": "125° - Billets \"Bon Plan\" datés adulte 1 parc sur une sélection de dates - Ex : Les Mardi, Jeudi et Dimanche pendant les vacances d'hiver",
+      "title": "147° - Billets \"Bon Plan\" datés adulte 1 parc sur une sélection de dates - Ex : Les Mardi, Jeudi et Dimanche pendant les vacances d'hiver",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/billets-bon-plan-dates-adulte-1-parc-sur-une-selection-de-date-ex-les-mardi-jeudi-et-dimanche-pendant-les-vacances-dhiver-3475723",
@@ -67,7 +158,7 @@
       "featured_score": 0
     },
     {
-      "title": "110° - [Précommande] Xenoblade Chronicles 3 sur Nintendo Switch 2",
+      "title": "118° - [Précommande] Xenoblade Chronicles 3 sur Nintendo Switch 2",
       "store": "Nintendo Switch 2 51",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-nintendo-switch-2-edition-3475428",
@@ -80,7 +171,7 @@
       "featured_score": 0
     },
     {
-      "title": "158° - [Clients Sosh/Orange] Écouteurs Samsung Galaxy Buds4 Pro (Via ODR Orange 50€, ODR Samsung 50€)",
+      "title": "284° - [Clients Sosh/Orange] Écouteurs Samsung Galaxy Buds4 Pro (Via ODR Orange 50€, ODR Samsung 50€)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/clients-soshorange-ecouteurs-samsung-galaxy-buds4-pro-via-odr-orange-50eur-odr-samsung-50eur-3475749",
@@ -93,7 +184,7 @@
       "featured_score": 0
     },
     {
-      "title": "120° - Sélection de Cadeaux offerts sur Elite Dangerous (Dématérialisé)",
+      "title": "147° - Sélection de Cadeaux offerts sur Elite Dangerous (Dématérialisé)",
       "store": "Elite Dangerous",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/selection-de-cadeaux-offerts-sur-elite-dangerous-dematerialise-3475648",
@@ -119,7 +210,7 @@
       "featured_score": 0
     },
     {
-      "title": "121° - Écran PC 31,5\" incurvé AOC QHD 180Hz Fast-VA",
+      "title": "123° - Écran PC 31,5\" incurvé AOC QHD 180Hz Fast-VA",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-aoc-qhd-180hz-fast-va-3474573",
@@ -145,7 +236,7 @@
       "featured_score": 0
     },
     {
-      "title": "125° - Baskets Nike Air Jordan 3 Retro - Tailles du 38,5 au 45,5",
+      "title": "132° - Baskets Nike Air Jordan 3 Retro - Tailles du 38,5 au 45,5",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-tailles-du-405-au-46-3474305",
@@ -158,7 +249,7 @@
       "featured_score": 0
     },
     {
-      "title": "109° - Darksiders III sur Nintendo Switch (Dématérialisé)",
+      "title": "120° - Darksiders III sur Nintendo Switch (Dématérialisé)",
       "store": "Nintendo Switch",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/darksiders-iii-sur-nintendo-switch-et-switch-2-799-eur-au-lieu-de-3999-eur-80-3475628",
@@ -171,7 +262,7 @@
       "featured_score": 0
     },
     {
-      "title": "152° - Dead Island 2 sur PS4/PS5 (extensions en promotion - dématérialisé)",
+      "title": "163° - Dead Island 2 sur PS4/PS5 (extensions en promotion - dématérialisé)",
       "store": "PS4",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/dead-island-2-ps4ps5-ou-extensions-en-promotion-dematerialise-3475700",
@@ -184,7 +275,7 @@
       "featured_score": 0
     },
     {
-      "title": "137° - Barre de Son Ultimea Aura S5T - 7.1, Dolby Atmos, Son Surround, App Contrôle, 420W",
+      "title": "139° - Barre de Son Ultimea Aura S5T - 7.1, Dolby Atmos, Son Surround, App Contrôle, 420W",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/ultimea-aura-s5t-71-barre-de-son-avec-dolby-atmos-son-surround-pour-home-cinema-tv-app-controle-420-w-3475034",
@@ -197,7 +288,7 @@
       "featured_score": 0
     },
     {
-      "title": "231° - Humble Bundle Choice Novembre 2026 - The Outer Worlds 2 + Mafia: TOC + Shinobi: AoV + 5 Jeux sur PC (Dématérialisé)",
+      "title": "244° - Humble Bundle Choice Novembre 2026 - The Outer Worlds 2 + Mafia: TOC + Shinobi: AoV + 5 Jeux sur PC (Dématérialisé)",
       "store": "PC",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/humble-bundle-choice-novembre-2026-the-outer-worlds-2-mafia-toc-shinobi-aov-5-jeux-sur-pc-dematerialise-3475699",
@@ -210,7 +301,7 @@
       "featured_score": 0
     },
     {
-      "title": "127° - Jouet Lego Animal Crossing - Promenade avec Méli et Mélo",
+      "title": "133° - Jouet Lego Animal Crossing - Promenade avec Méli et Mélo",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/lego-animal-crossing-promenade-avec-meli-et-melo-3475594",
@@ -223,7 +314,7 @@
       "featured_score": 0
     },
     {
-      "title": "135° - Lot de 10 filtres à eau pour machine à café Magnifica s DLSC002 (Vendeur tiers - via prévoyez et économisez)",
+      "title": "137° - Lot de 10 filtres à eau pour machine à café Magnifica s DLSC002 (Vendeur tiers - via prévoyez et économisez)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/lot-de-10-filtres-a-eau-pour-machine-a-cafe-filtre-a-ea-magnifica-s-dlsc002-3474860",
@@ -249,7 +340,7 @@
       "featured_score": 0
     },
     {
-      "title": "166° - Mini Shampouineuse sans fil Bissell SpotClean 40651",
+      "title": "186° - Mini Shampouineuse sans fil Bissell SpotClean 40651",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/mini-shampouineuse-sans-fil-bissell-spotclean-40651-3475641",
@@ -262,7 +353,7 @@
       "featured_score": 0
     },
     {
-      "title": "145° - Séjour en Crète : 8J/7N pour 2 – Semiramis Village 4* | Vols A/R de Marseille, tout inclus | 289€/p (Mai)",
+      "title": "158° - Séjour en Crète : 8J/7N pour 2 – Semiramis Village 4* | Vols A/R de Marseille, tout inclus | 289€/p (Mai)",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/sejour-en-crete-8j7n-pour-2-semiramis-village-4-vols-ar-de-marseille-tout-inclus-289eurp-mai-3475205",
@@ -275,7 +366,7 @@
       "featured_score": 0
     },
     {
-      "title": "141° - Écran PC 27\" HKC B2742A - UHD (3840 x 2160), 60Hz, Dalle IPS, USB-C 65 W, 5 ms",
+      "title": "139° - Écran PC 27\" HKC B2742A - UHD (3840 x 2160), 60Hz, Dalle IPS, USB-C 65 W, 5 ms",
       "store": "Magasin à identifier",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-hkc-b2742a-uhd-3840-x-2160-60hz-dalle-ips-usb-c-65-w-5-ms-3472365",
@@ -288,7 +379,7 @@
       "featured_score": 0
     },
     {
-      "title": "129° - Shadow Man Remastered sur Xbox One & Series X|S (Dématérialisé)",
+      "title": "134° - Shadow Man Remastered sur Xbox One & Series X|S (Dématérialisé)",
       "store": "Xbox One & Series X",
       "source": "Dealabs",
       "url": "https://www.dealabs.com/bons-plans/shadow-man-remastered-sur-xbox-one-series-xs-dematerialise-3475602",
@@ -296,97 +387,6 @@
       "category": "Gaming",
       "original_price": null,
       "sale_price": 3.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "146° - Penne Cucina 1 kg",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/penne-cucina-1-kg-3475597",
-      "image": "https://static-pepper.dealabs.com/threads/raw/seguw/3475597_1/re/150x150/qt/55/3475597_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 0.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "184° - T-shirt Levi's - Femme",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/t-shirt-levis-femme-3475604",
-      "image": "https://static-pepper.dealabs.com/threads/raw/V4Xod/3475604_1/re/150x150/qt/55/3475604_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 8.7,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "117° - Kit Solaire Autoconsommation 3090 Wc Trina Solar, Hoymiles",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/kit-solaire-autoconsommation-3090-wc-trina-solar-hoymiles-3474704",
-      "image": "https://static-pepper.dealabs.com/threads/raw/rAwdD/3474704_1/re/150x150/qt/55/3474704_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 1199.0,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "118° - Dragon Quest I & II HD-2D Remake sur Nintendo Switch 2 (Sélection de magasins)",
-      "store": "Leclerc",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/dragon-quest-i-ii-hd-2d-remake-sur-nintendo-switch-2-selection-de-magasins-3475026",
-      "image": "https://static-pepper.dealabs.com/threads/raw/yjdM8/3475026_1/re/150x150/qt/55/3475026_1.jpg",
-      "category": "Gaming",
-      "original_price": null,
-      "sale_price": 33.68,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "154° - Jouet Lego Icons 11376 - Ford Model T",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/lego-icons-11376-ford-model-t-3475633",
-      "image": "https://static-pepper.dealabs.com/threads/raw/UEx7R/3475633_1/re/150x150/qt/55/3475633_1.jpg",
-      "category": "LEGO & loisirs",
-      "original_price": null,
-      "sale_price": 79.99,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "138° - Vidéoprojecteur Dangbei Mars Pro 2 DBOX02/Pro - DLP Laser 4K, 2450 Lumens, Google TV Netflix",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/videoprojecteur-dangbei-mars-pro-2-dbox02pro-dlp-laser-4k-2450-lumens-google-tv-netflix-3474397",
-      "image": "https://static-pepper.dealabs.com/threads/raw/gJy9e/3474397_1/re/150x150/qt/55/3474397_1.jpg",
-      "category": "Autres bons plans",
-      "original_price": null,
-      "sale_price": 849.15,
-      "discount_percent": null,
-      "price_verified": false,
-      "featured_score": 0
-    },
-    {
-      "title": "153° - Lot de 192 Tablettes Lave-Vaisselle Fairy Platinum Plus",
-      "store": "Magasin à identifier",
-      "source": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/lot-de-192-tablettes-lave-vaisselle-fairy-platinum-plus-3475544",
-      "image": "https://static-pepper.dealabs.com/threads/raw/JIH0w/3475544_1/re/150x150/qt/55/3475544_1.jpg",
-      "category": "High-tech",
-      "original_price": null,
-      "sale_price": 27.9,
       "discount_percent": null,
       "price_verified": false,
       "featured_score": 0
